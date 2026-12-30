@@ -1,10 +1,16 @@
 # AAS77733 Reproducibility Package
 
-Reproducibility repository for the revised manuscript:
+Historical analysis code related to “How Large a Redshift Step Can Hide in Pantheon+? Limits from a Covariance-matched Search, and Why Such Searches Miss Survey Zero Points”. The numerical checkpoints below describe the earlier analysis, not the accepted article.
+
+Earlier manuscript title:
 
 **A global test of an apparent mid-redshift residual feature in Pantheon+ Type Ia supernovae**
 
 This repository isolates the code paths and tests used to support the revised AAS77733 analysis from the larger `byDenoso/Pantheon` development repository.
+
+## Archived releases
+
+The later 2026.11.03-r1 software and derived-data archives associated with this work are available at [software DOI 10.5281/zenodo.23934446](https://doi.org/10.5281/zenodo.23934446) (MIT) and [derived-data DOI 10.5281/zenodo.23934478](https://doi.org/10.5281/zenodo.23934478) (CC BY 4.0). These DOI-bearing releases document an earlier analysis, not the complete accepted article. Use the version-specific archive applicable to the result cited.
 
 ## Scope
 
@@ -77,7 +83,7 @@ A DOI-bearing archival release, e.g. Zenodo, should be created from the final ac
 
 ## License
 
-No new software license is asserted here until the license status of the upstream code is explicitly resolved.
+The author’s software and documentation are distributed under the [MIT License](LICENSE). Upstream data and third-party material retain their own terms. The separate derived-data archive is not covered by this software license.
 
 
 ## Verification

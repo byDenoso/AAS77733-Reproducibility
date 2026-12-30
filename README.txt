@@ -1,10 +1,19 @@
 AAS77733 REPRODUCIBILITY PACKAGE
 
-Manuscript:
+Historical analysis only; the numerical checkpoints below are not those of the accepted article.
+
+Earlier manuscript:
 A global test of an apparent mid-redshift residual feature in Pantheon+ Type Ia supernovae
 
+Associated article:
+How Large a Redshift Step Can Hide in Pantheon+? Limits from a Covariance-matched Search, and Why Such Searches Miss Survey Zero Points
+
+Historical Zenodo archives (not the complete accepted article):
+Software: https://doi.org/10.5281/zenodo.23934446 (MIT)
+Derived data: https://doi.org/10.5281/zenodo.23934478 (CC BY 4.0)
+
 Purpose:
-This repository is the frozen reproducibility package for the revised AAS77733 analysis. It supports a non-detection / identifiability result for the historical z~0.4 residual candidate.
+This repository is a frozen earlier reproducibility package for the AAS77733 analysis. It supports a non-detection / identifiability result for the historical z~0.4 residual candidate.
 
 Reference runtime:
 Python 3.13
@@ -96,8 +105,7 @@ Instituto de Fisica, Universidade Federal do Rio de Janeiro (UFRJ), Rio de Janei
 Reuse requirements / license status:
 - Third-party Pantheon+ and DES-SN5YR products are not redistributed; follow the licenses/terms of their upstream releases.
 - Scientific source files in this package derive from the author's frozen byDenoso/Pantheon commits.
-- No new software reuse license is asserted by this package until the upstream code license is explicitly resolved. See LICENSE_PENDING.md.
-- This license state must be reviewed when creating the DOI-bearing archival deposit; it does not alter the numerical reproducibility record.
+- The author’s software and documentation are distributed under the MIT License (see LICENSE). The separate derived-data archive is not covered by this software license.
 
 Final R1 pre-Zenodo QA (2026-09-21):
 - Manuscript: 7 pages, AASTeX631, scientific claim frozen as NON_DETECTION.

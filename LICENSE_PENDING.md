@@ -1,5 +1,3 @@
 # License status
 
-The scientific source files here are copied from the author's upstream `byDenoso/Pantheon` repository at exact frozen commits.
-
-No new software license is asserted until the upstream code license is explicitly resolved. A manuscript publication license does not automatically determine the software license for code.
+The author’s software and documentation now carry the [MIT License](LICENSE), matching the historical software archive. This license does not apply to externally sourced data or third-party materials. See the README for version-specific archive links.
