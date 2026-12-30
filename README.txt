@@ -8,6 +8,11 @@ A global test of an apparent mid-redshift residual feature in Pantheon+ Type Ia 
 Associated article:
 How Large a Redshift Step Can Hide in Pantheon+? Limits from a Covariance-matched Search, and Why Such Searches Miss Survey Zero Points
 
+Accepted article R3.1 archival products:
+Software: https://doi.org/10.5281/zenodo.25815317 (MIT)
+Derived data: https://doi.org/10.5281/zenodo.25815273 (CC BY 4.0)
+For the recovered accepted-analysis scope and provenance, consult the archives' README and crosswalk. This GitHub tree remains an earlier development snapshot.
+
 Historical Zenodo archives (not the complete accepted article):
 Software: https://doi.org/10.5281/zenodo.23934446 (MIT)
 Derived data: https://doi.org/10.5281/zenodo.23934478 (CC BY 4.0)

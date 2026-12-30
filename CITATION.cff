@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "This repository snapshot documents an earlier analysis; see the README for version-specific historical archives."
+message: "This repository snapshot documents an earlier analysis. For the accepted article's recovered R3.1 archival products, cite software DOI 10.5281/zenodo.25815317 and derived data DOI 10.5281/zenodo.25815273; see the archive scope."
 title: "Historical Pantheon+ redshift-step analysis software"
 license: MIT
 type: software

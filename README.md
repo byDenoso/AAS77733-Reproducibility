@@ -8,6 +8,13 @@ Earlier manuscript title:
 
 This repository isolates the code paths and tests used to support the revised AAS77733 analysis from the larger `byDenoso/Pantheon` development repository.
 
+## Accepted article: R3.1 archival products
+
+- [Analysis software, DOI 10.5281/zenodo.25815317](https://doi.org/10.5281/zenodo.25815317) (MIT).
+- [Derived data, DOI 10.5281/zenodo.25815273](https://doi.org/10.5281/zenodo.25815273) (CC BY 4.0).
+
+The R3.1 archives are the version-specific products associated with the accepted article, including the recovered 62-redshift scan and DES analysis, plotted data for all four figures, and Tables 1 and A1. Their README and provenance crosswalk identify the recovered scope and distinguish original numerical products from figure-derived values. This GitHub tree remains the earlier development snapshot described below; retrieve the R3.1 software archive for the accepted analysis code.
+
 ## Archived releases
 
 The later 2026.11.03-r1 software and derived-data archives associated with this work are available at [software DOI 10.5281/zenodo.23934446](https://doi.org/10.5281/zenodo.23934446) (MIT) and [derived-data DOI 10.5281/zenodo.23934478](https://doi.org/10.5281/zenodo.23934478) (CC BY 4.0). These DOI-bearing releases document an earlier analysis, not the complete accepted article. Use the version-specific archive applicable to the result cited.
